@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+    <title>Student Performance Predictor</title>
+</head>
+
+<body style="text-align:center; font-family:Arial;">
+
+```
+<h1>Student Performance Predictor</h1>
+
+<form action="/predict" method="post">
+
+    <input type="number" name="Hours Studied" placeholder="Hours Studied" required><br><br>
+
+    <input type="number" name="Previous Scores" placeholder="Previous Scores" required><br><br>
+
+    <select name="Extracurricular Activities" required>
+        <option value="">Extracurricular Activities</option>
+        <option value="Yes">Yes</option>
+        <option value="No">No</option>
+    </select><br><br>
+
+    <input type="number" name="Sleep Hours" placeholder="Sleep Hours" required><br><br>
+
+    <input type="number" name="Sample Question Papers Practiced"
+           placeholder="Sample Papers Practiced" required><br><br>
+
+    <button type="submit">Predict</button>
+
+</form>
+
+<h2>{{ prediction_text }}</h2>
+```
+
+</body>
+</html>
